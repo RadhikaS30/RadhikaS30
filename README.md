@@ -20,7 +20,6 @@ AI/ML Enthusiast • Deep Learning • Computer Vision
 - Machine Learning
 - Deep Learning
 - Computer Vision
-- Healthcare AI
 - Blockchain
 - Apache Kafka
 
